@@ -46,16 +46,22 @@ The local source files are authoritative evidence of the user's current working 
 
 These are planned milestones, not authorization to start them. Scope and order may change after discussion.
 
-| Version | Planned focus | Status |
+| Version | Planned focus | Estimated effort | Status |
 |---|---|---|
-| 0.3 Alpha | Foundation and stability: startup reliability, bug fixes, signing/update path, offline resources | Not started — awaiting approval |
-| 0.4 Alpha | Settings and personalization: app/voice languages, editable Mercy name, app information | Planned |
-| 0.5 Alpha | Memory and chat: conversation persistence, memory management, delete conversations, reliable local storage | Planned |
-| 0.6 Alpha | File management: attachments, previews, storage permissions, OBB status and clear missing-file errors | Planned |
-| 0.7 Alpha | Voice system: input, language settings, microphone permissions, Sinhala and English recognition tests | Planned |
-| 0.8 Alpha | Image and intelligence: image attachments/previews, OCR investigation, unsupported-file handling, offline intelligence research | Planned |
-| 0.9 Alpha | Release preparation: bug fixing, low-end performance, privacy/permissions, F-Droid compatibility and dependency/license review | Planned |
-| 1.0 | First stable release | Planned |
+| 0.3 Alpha | Foundation and stability: startup reliability, bug fixes, signing/update path, offline resources | 3–5 focused development days (provisional; excludes major toolchain/OBB blockers) | Not started — awaiting approval |
+| 0.4 Alpha | Settings and personalization: app/voice languages, editable Mercy name, app information | To be estimated | Planned |
+| 0.5 Alpha | Memory and chat: conversation persistence, memory management, delete conversations, reliable local storage | To be estimated | Planned |
+| 0.6 Alpha | File management: attachments, previews, storage permissions, OBB status and clear missing-file errors | To be estimated | Planned |
+| 0.7 Alpha | Voice system: input, language settings, microphone permissions, Sinhala and English recognition tests | To be estimated | Planned |
+| 0.8 Alpha | Image and intelligence: image attachments/previews, OCR investigation, unsupported-file handling, offline intelligence research | To be estimated | Planned |
+| 0.9 Alpha | Release preparation: bug fixing, low-end performance, privacy/permissions, F-Droid compatibility and dependency/license review | To be estimated | Planned |
+| 1.0 | First stable release | To be estimated | Planned |
+
+## Versioning and Semi Alpha rule
+
+Follow `POLICY.md` for the full conditional Semi Alpha policy. In short: if a milestone passes all required tests, skip its Semi Alpha version and proceed to the next milestone. If blocking problems prevent completion, a clearly labelled Semi Alpha may be used for partial testing; continue working on the same milestone until its acceptance criteria pass. A Semi Alpha is not a completed milestone.
+
+Estimates are planning ranges, not promised release dates. The 0.3 estimate is provisional and assumes the OBB/source reconciliation and Android build toolchain do not introduce major blockers. Re-estimate when the source and build environment have been inspected.
 
 ## Progress update procedure
 
